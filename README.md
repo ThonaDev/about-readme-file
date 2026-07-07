@@ -22,3 +22,7 @@ php artisan serve
 - Laravel
 - MySQL
 - Bootstrap
+
+### Deployment
+
+- vercel
